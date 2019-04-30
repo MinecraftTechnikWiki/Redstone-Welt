@@ -1,0 +1,6 @@
+[submodule "Technik-Wiki"]
+	path = datapacks/Technik-Wiki
+	url = https://github.com/MinecraftTechnikWiki/Technik-Wiki
+[submodule "Technik-Wiki-Entwicklung"]
+	path = datapacks/Technik-Wiki-Entwicklung
+	url = https://github.com/MinecraftTechnikWiki/Technik-Wiki-Entwicklung
