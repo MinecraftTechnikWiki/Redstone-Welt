@@ -4,3 +4,15 @@
 [submodule "Technik-Wiki-Entwicklung"]
 	path = datapacks/Technik-Wiki-Entwicklung
 	url = https://github.com/MinecraftTechnikWiki/Technik-Wiki-Entwicklung
+[submodule "Anlagen"]
+	path = datapacks/Anlagen
+	url = https://github.com/MinecraftTechnikWiki/Anlagen
+[submodule "Vorrichtungen"]
+	path = datapacks/Vorrichtungen
+	url = https://github.com/MinecraftTechnikWiki/Vorrichtungen
+[submodule "Schaltnetze"]
+	path = datapacks/Schaltnetze
+	url = https://github.com/MinecraftTechnikWiki/Schaltnetze
+[submodule "Schaltwerke"]
+	path = datapacks/Schaltwerke
+	url = https://github.com/MinecraftTechnikWiki/Schaltwerke
