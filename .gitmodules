@@ -16,3 +16,9 @@
 [submodule "Schaltwerke"]
 	path = datapacks/Schaltwerke
 	url = https://github.com/MinecraftTechnikWiki/Schaltwerke
+[submodule "Grundmodule"]
+	path = datapacks/Grundmodule
+	url = https://github.com/MinecraftTechnikWiki/Grundmodule
+[submodule "Schaltkreise"]
+	path = datapacks/Schaltkreise
+	url = https://github.com/MinecraftTechnikWiki/Schaltkreise
