@@ -1,0 +1,35 @@
+name: Release world for new version
+
+on:
+  push:
+    tags:
+      - '1.*'
+
+env:
+  VERSION_NAME: ${{ github.event.repository.name }}-${{ github.ref_name }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout world
+        uses: actions/checkout@v5
+        with:
+          submodules: recursive
+          path: ${{ env.VERSION_NAME }}
+
+      - name: Build world
+        run: |
+          mkdir output
+
+          echo ::group::Building world
+          zip -rv "output/${{ env.VERSION_NAME }}.zip" ${{ env.VERSION_NAME }} -x ".*" "**/.*"
+          echo ::endgroup::
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v2
+        with:
+          draft: true
+          preserve_order: true
+          files: output/*.zip
+          name: TW ${{ github.event.repository.name }} ${{ github.ref_name }}
